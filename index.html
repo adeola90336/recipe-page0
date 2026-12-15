@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Recipe page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap" rel="stylesheet">
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    p{
+      font-family: Outfit;
+      font-weight: 400;
+    }
+    body{
+      width: 32%;
+      background-color:  hsl(30, 54%, 90%);
+      /*padding: 20px 100px;*/
+      padding-top: 200px;
+      padding-bottom: 200px;
+      padding-left: 1000px;
+      font-family: Outfit, sans-serif ;
+      font-weight: 400;
+      
+    }
+    h1, h3{
+      font-family: Young Serif, serif;
+    }
+    .card{
+      display: grid;
+      grid-template-columns: repeat(2,1fr);
+      }
+      .card span:last-child{
+        color: hsl(14, 45%, 36%);
+        font-weight: bold;
+      }
+    
+    .recipe{
+      background-color: white;
+      padding: 30px;
+      border-radius: 20px;
+    }
+    img{
+      border-radius: 20px;
+    }
+    .time{
+      background-color: hsl(330, 100%, 98%);
+      width: 650px;
+      height: 110px;
+      padding-top: 5px;
+      padding-bottom: 30px;
+      margin-top: 20px ;
+      border-radius: 20px;
+    }
+    .min h3{
+      color: hsl(332, 51%, 32%);
+      padding-left: 25px;
+       }
+       li{
+        padding-left: 10px;
+       }
+       .food{
+        color: hsl(30, 10%, 34%);
+       }
+       .and li::marker{
+        color: hsl(332, 51%, 32%);
+       }
+       .oil{
+        color: hsl(14, 45%, 36%);
+       }
+       .of li::marker{
+        color:hsl(14, 45%, 36%) ;
+       }
+       .off li::marker{
+        color: hsl(14, 45%, 36%);
+       }
+       .table{
+        color: hsl(14, 45%, 36%);
+       }
+       .once{
+        color: hsl(30, 10%, 34%);
+        font-weight: bold;
+       }
+
+      
+        
+       @media (min-width: 767px) {
+          margin: 0 auto;
+        }
+       
+       img{
+          width: 100%;
+          margin: auto;
+        }
+        .time{
+          width: 100%;
+          margin: auto;
+        }
+        body{
+          width: 15%;
+          height: auto;
+        }
+
+        @media (min-width:1440px ) {
+            box-sizing: border-box;
+            max-width: 1440px
+            margin: 0 auto;
+          }
+    
+        body{
+          width: 35
+
+        }
+      
+          
+        
+       
+       
+
+    
+  </style>
+  
+
+
+</head>
+<body>
+  <div class="recipe">
+  <header>
+  <img src="/assets/images/image-omelette.jpeg" width="650">
+  <h1>Simple Omelette Recipe</h1>
+  </header>
+
+  <div class="only"><p>
+  An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked 
+  to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+ </p> </div>
+
+  <div class="time">
+    <div class="min"><h3>Preparation time</h3></div>
+    <ul class="and"><p>
+  <li><span class="food"><b>Total</b></span>: Approximately 10 minutes</li>
+  <li><span class="food"><b>Preparation</b></span>: 5 minutes</li>
+  <li><span class="food"><b>Cooking</b></span>: 5 minutes</li>
+   </p> </ul>
+  </div>
+
+  <section>
+ <h1 class="oil">Ingredients</h1>
+ <ul type="square" class="of"><p>
+
+ <li> 2-3 large eggs</li>
+ <li> Salt, to taste</li>
+ <li> Pepper, to taste</li>
+ <li> 1 tablespoon of butter or oil</li>
+ <li> Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+ </p> </ul>
+  </section>
+<hr>
+
+<section>
+  <h1 class="oil">Instructions</h1>
+  <ol type="1" class="off"><p>
+
+  <li><span class="once">Beat the eggs</span>: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed. 
+  You can add a tablespoon of water or milk for a fluffier texture.</li>
+
+ <li><span class="once"> Heat the pan</span>: Place a non-stick frying pan over medium heat and add butter or oil.</li>
+
+  <li><span class="once">Cook the omelette</span>: Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure 
+  the eggs evenly coat the surface.</li>
+
+ <li> <span class="once">Add fillings (optional)</span>: When the eggs begin to set at the edges but are still slightly runny in the 
+  middle, sprinkle your chosen fillings over one half of the omelette.</li>
+
+  <li><span class="once">Fold and serve</span>: As the omelette continues to cook, carefully lift one edge and fold it over the 
+  fillings. Let it cook for another minute, then slide it onto a plate.</li>
+
+  <li><span class="once">Enjoy</span>: Serve hot, with additional salt and pepper if needed.</li>
+  </p></ol>
+</section>
+<hr>
+
+<div class="nutrition">
+ <h1 class="table">Nutrition</h1>
+  <p>The table below shows nutritional values per serving without the additional fillings.
+  <div class="card">
+ <span> Calories</span>
+  <span>277kcal</span>
+  </div>
+  <hr>
+
+  <div class="card">
+ <span>Carbs</span>
+  <span>0g</span>
+  </div>
+  <hr>
+
+  <div class="card">
+<span> Protein</span>
+  <span>20g</span>
+  </div>
+  <hr>
+
+  <div class="card">
+ <span>Fat </span>
+  <span>22g</span>
+  </div>
+  </p>
+</div>
+<br>
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Bode Aishat</a>.
+  </footer>
+  </div>
+</body>
+</html>
